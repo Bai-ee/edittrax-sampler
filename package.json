@@ -1,0 +1,22 @@
+{
+  "name": "edittrax-sampler",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "description": "EditTrax Sampler: a virtual SP-16 sampler that runs in the browser. Unofficial.",
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "test": "node --test --test-concurrency=1 'src/**/__tests__/*.test.{js,mjs}'"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.2.5",
+    "react-dom": "19.2.5"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
